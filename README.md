@@ -1,6 +1,6 @@
 # Hi, I'm Adam Wait
 
-I'm an MS Bioinformatics student at Indiana University Indianapolis with a background in analytical chemistry, molecular testing, and high-throughput data analysis. My interests include bioinformatics, machine learning, RNA biology, differential expression analysis, and biomedical data science.
+I'm an MS Bioinformatics student at Indiana University Indianapolis with a background in analytical chemistry, molecular testing, and high-throughput data analysis. My interests include bioinformatics, machine learning, RNA biology,  and biomedical data science.
 
 ## Featured Projects
 
